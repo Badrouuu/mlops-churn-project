@@ -1,1 +1,3 @@
 .venv/
+mlruns/
+confusion_matrix.png

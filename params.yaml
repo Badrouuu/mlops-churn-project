@@ -1,0 +1,11 @@
+data:
+  path: "data/raw/churn.csv"
+  test_size: 0.2
+  random_state: 42
+  version_tag: "v2"
+
+model:
+  type: "random_forest"
+  n_estimators: 250
+  max_depth: 10
+  C: 0.5
