@@ -1,0 +1,5 @@
+outs:
+- md5: 7d0bed713cf3818a50a957c2bf77ba52
+  size: 21598
+  hash: md5
+  path: churn.csv
