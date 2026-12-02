@@ -1,0 +1,7 @@
+.venv/
+.git/
+__pycache__/
+.dvc/
+*.pyc
+data/
+mlruns/
