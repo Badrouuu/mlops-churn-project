@@ -1,5 +1,5 @@
 # Image Python officielle legere (Debian Linux)
-FROM python:3.9-slim
+FROM python:3.12-slim
 # Empeche Python d'ecrire des fichiers .pyc et force l'affichage direct des logs
 ENV PYTHONDONTWRITEBYTECODE=1 \
 PYTHONUNBUFFERED=1

@@ -13,10 +13,10 @@ jobs:
       - name: Recuperation du code source
         uses: actions/checkout@v4
 
-      - name: Configuration de Python 3.9
+      - name: Configuration de Python 3.12
         uses: actions/setup-python@v5
         with:
-          python-version: "3.9"
+          python-version: "3.12"
 
       - name: Installation des dependances
         run: |
